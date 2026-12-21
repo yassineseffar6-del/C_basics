@@ -55,3 +55,4 @@ The expected output is written in a comment next to each `printf`.
 | [`38_dynamic_array.c`](38_dynamic_array.c) | an array that grows: when it is full, realloc hands back a bigger block. |
 | [`39_binary_search_tree.c`](39_binary_search_tree.c) | a tree where smaller values go left and bigger go right, so search halves the work. |
 | [`40_hash_table.c`](40_hash_table.c) | turn a word into a number (a hash) to jump straight to its bucket. |
+| [`41_union.c`](41_union.c) | a union keeps ONE of several types in the same memory; a tag says which one. |
