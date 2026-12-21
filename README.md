@@ -52,3 +52,4 @@ The expected output is written in a comment next to each `printf`.
 | [`35_loop_patterns.c`](35_loop_patterns.c) | (no summary yet) |
 | [`36_while_loop.c`](36_while_loop.c) | (no summary yet) |
 | [`37_struct_pointers.c`](37_struct_pointers.c) | with a pointer to a struct, p->x is a short way to write (*p).x. |
+| [`38_dynamic_array.c`](38_dynamic_array.c) | an array that grows: when it is full, realloc hands back a bigger block. |
