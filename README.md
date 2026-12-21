@@ -57,3 +57,4 @@ The expected output is written in a comment next to each `printf`.
 | [`40_hash_table.c`](40_hash_table.c) | turn a word into a number (a hash) to jump straight to its bucket. |
 | [`41_union.c`](41_union.c) | a union keeps ONE of several types in the same memory; a tag says which one. |
 | [`42_variadic.c`](42_variadic.c) | a function can take "any number" of arguments, like printf does, with stdarg.h. |
+| [`43_qsort.c`](43_qsort.c) | qsort sorts anything, if you give it a function that compares two items. |
