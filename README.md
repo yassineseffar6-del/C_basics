@@ -56,3 +56,4 @@ The expected output is written in a comment next to each `printf`.
 | [`39_binary_search_tree.c`](39_binary_search_tree.c) | a tree where smaller values go left and bigger go right, so search halves the work. |
 | [`40_hash_table.c`](40_hash_table.c) | turn a word into a number (a hash) to jump straight to its bucket. |
 | [`41_union.c`](41_union.c) | a union keeps ONE of several types in the same memory; a tag says which one. |
+| [`42_variadic.c`](42_variadic.c) | a function can take "any number" of arguments, like printf does, with stdarg.h. |
