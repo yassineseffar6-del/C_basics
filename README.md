@@ -1,1 +1,54 @@
-您好
+# C basics
+
+Small, runnable C programs, one idea per file. Read the comment at the top,
+run the program, then change something and run it again.
+
+## How to run one
+
+```bash
+gcc -Wall -Wextra -std=c99 04_loops.c -o loops
+./loops
+```
+
+The expected output is written in a comment next to each `printf`.
+
+## Tutorials
+
+| File | Idea |
+|---|---|
+| [`02_variables.c`](02_variables.c) | every variable has a type, fixed when you create it. |
+| [`03_conditions.c`](03_conditions.c) | run some lines only when a test is true. |
+| [`04_loops.c`](04_loops.c) | repeat lines. |
+| [`05_functions.c`](05_functions.c) | give a block of code a name so you can reuse it. |
+| [`06_arrays_strings.c`](06_arrays_strings.c) | an array is a row of boxes of the same type. |
+| [`07_pointers.c`](07_pointers.c) | a pointer is a variable that stores the ADDRESS of another variable. |
+| [`08_structs.c`](08_structs.c) | a struct groups several values under one name. |
+| [`09_input.c`](09_input.c) | read a number typed by the user, and check that it really is one. |
+| [`10_switch.c`](10_switch.c) | switch picks a branch according to the exact value of one variable. |
+| [`11_do_while.c`](11_do_while.c) | do ... while runs the block FIRST and tests afterwards, |
+| [`12_const.c`](12_const.c) | const means "I promise not to change this". |
+| [`13_string_functions.c`](13_string_functions.c) | you cannot join or compare strings with + or ==. Use functions. |
+| [`14_2d_arrays.c`](14_2d_arrays.c) | a 2D array is a grid. You write grid[row][column]. |
+| [`15_recursion.c`](15_recursion.c) | a recursive function calls itself on a smaller problem. |
+| [`16_malloc.c`](16_malloc.c) | ask for memory while the program runs, then give it back. |
+| [`17_files.c`](17_files.c) | write to a file, then read it back. |
+| [`18_enum_typedef.c`](18_enum_typedef.c) | enum gives names to numbers; typedef gives a new name to a type. |
+| [`19_pointer_arithmetic.c`](19_pointer_arithmetic.c) | adding 1 to a pointer moves it to the NEXT element, not the next byte. |
+| [`20_command_line.c`](20_command_line.c) | a program can receive words typed after its name. |
+| [`21_static.c`](21_static.c) | a static variable inside a function keeps its value between calls. |
+| [`22_macros.c`](22_macros.c) | #define replaces text BEFORE the program is compiled. |
+| [`23_bits.c`](23_bits.c) | work directly on the 0s and 1s of a number. |
+| [`24_function_pointers.c`](24_function_pointers.c) | a pointer can hold the address of a function, |
+| [`25_linked_list.c`](25_linked_list.c) | a chain of boxes, each holding a value and the address of the next box. |
+| [`26_stack.c`](26_stack.c) | a stack is "last in, first out", like a pile of plates. |
+| [`27_sorting.c`](27_sorting.c) | bubble sort swaps neighbours until nothing is out of order. |
+| [`28_binary_search.c`](28_binary_search.c) | on a SORTED array, halve the search range at every step. |
+| [`29_gcd_primes.c`](29_gcd_primes.c) | Euclid's algorithm and a prime test, both with loops only. |
+| [`30_string_reverse.c`](30_string_reverse.c) | reverse a string in place by swapping both ends towards the middle. |
+| [`31_queue.c`](31_queue.c) | a queue is "first in, first out", like people waiting in line. |
+| [`32_fibonacci.c`](32_fibonacci.c) | each Fibonacci number is the sum of the two before it. |
+| [`33_matrix_multiply.c`](33_matrix_multiply.c) | entry (i, j) of A x B is row i of A times column j of B. |
+| [`34_pair6.c`](34_pair6.c) | (no summary yet) |
+| [`35_loop_patterns.c`](35_loop_patterns.c) | (no summary yet) |
+| [`36_while_loop.c`](36_while_loop.c) | (no summary yet) |
+| [`37_struct_pointers.c`](37_struct_pointers.c) | with a pointer to a struct, p->x is a short way to write (*p).x. |
