@@ -1,7 +1,6 @@
-#include <stdio.h>
+// Idea: a loop inside a loop draws grids: the outer one picks the row, the inner one fills it.
 
-/* Prints a right-angled triangle of stars, then a multiplication table,
-   using nested for loops. */
+#include <stdio.h>
 
 int main(void) {
     int rows = 5;
