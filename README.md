@@ -94,3 +94,4 @@ The expected output is written in a comment next to each `printf`.
 | [Glossary](docs/glossary.md) | The words used in the tutorials, one sentence each. |
 | [Splitting a program into files](docs/header_files.md) | The `.h` says what exists, the `.c` says how it works. |
 | [Operators and their priority](docs/operators.md) | What is computed first, and the traps that come with it. |
+| [Pointers on one page](docs/pointers.md) | The symbols `&`, `*` and `->`, with one picture. |
