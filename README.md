@@ -64,3 +64,4 @@ The expected output is written in a comment next to each `printf`.
 | [`47_sizeof.c`](47_sizeof.c) | sizeof gives the size of a type or variable, in bytes. |
 | [`48_integer_limits.c`](48_integer_limits.c) | an int has a biggest value; check BEFORE you go past it. |
 | [`49_float_compare.c`](49_float_compare.c) | decimals are stored approximately, so never compare them with ==. |
+| [`50_characters.c`](50_characters.c) | a char is a small number, so you can do arithmetic on letters. |
