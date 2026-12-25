@@ -25,7 +25,7 @@ The expected output is written in a comment next to each `printf`.
 | [`08_structs.c`](08_structs.c) | a struct groups several values under one name. |
 | [`09_input.c`](09_input.c) | read a number typed by the user, and check that it really is one. |
 | [`10_switch.c`](10_switch.c) | switch picks a branch according to the exact value of one variable. |
-| [`11_do_while.c`](11_do_while.c) | do ... while runs the block FIRST and tests afterwards, |
+| [`11_do_while.c`](11_do_while.c) | do ... while runs the block FIRST and tests afterwards, so it always runs at least once. |
 | [`12_const.c`](12_const.c) | const means "I promise not to change this". |
 | [`13_string_functions.c`](13_string_functions.c) | you cannot join or compare strings with + or ==. Use functions. |
 | [`14_2d_arrays.c`](14_2d_arrays.c) | a 2D array is a grid. You write grid[row][column]. |
