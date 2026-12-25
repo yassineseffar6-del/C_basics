@@ -73,3 +73,4 @@ The expected output is written in a comment next to each `printf`.
 | [`56_merge_sort.c`](56_merge_sort.c) | cut the array in two, sort each half, then merge the two sorted halves. |
 | [`57_sieve.c`](57_sieve.c) | to find every prime up to N, cross out the multiples of each prime. |
 | [`58_fast_power.c`](58_fast_power.c) | square the base and halve the exponent, so 2^30 takes 5 turns instead of 30. |
+| [`59_to_binary.c`](59_to_binary.c) | the remainder of a division by 2 gives the binary digits, from last to first. |
