@@ -79,3 +79,4 @@ The expected output is written in a comment next to each `printf`.
 | [`62_array_of_strings.c`](62_array_of_strings.c) | an array of strings is an array of pointers, each one to a first letter. |
 | [`63_doubly_linked_list.c`](63_doubly_linked_list.c) | give each box a link to the previous one too, and you can walk both ways. |
 | [`64_dynamic_grid.c`](64_dynamic_grid.c) | a grid sized at run time can be ONE block; cell (r, c) sits at r * cols + c. |
+| [`65_assert.c`](65_assert.c) | assert stops the program at once when something you were sure of is false. |
