@@ -48,7 +48,7 @@ The expected output is written in a comment next to each `printf`.
 | [`31_queue.c`](31_queue.c) | a queue is "first in, first out", like people waiting in line. |
 | [`32_fibonacci.c`](32_fibonacci.c) | each Fibonacci number is the sum of the two before it. |
 | [`33_matrix_multiply.c`](33_matrix_multiply.c) | entry (i, j) of A x B is row i of A times column j of B. |
-| [`34_pair6.c`](34_pair6.c) | (no summary yet) |
+| [`34_pair6.c`](34_pair6.c) | a function returns only one thing, but that thing can be a struct holding a pair. |
 | [`35_loop_patterns.c`](35_loop_patterns.c) | (no summary yet) |
 | [`36_while_loop.c`](36_while_loop.c) | (no summary yet) |
 | [`37_struct_pointers.c`](37_struct_pointers.c) | with a pointer to a struct, p->x is a short way to write (*p).x. |
