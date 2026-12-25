@@ -59,3 +59,4 @@ The expected output is written in a comment next to each `printf`.
 | [`42_variadic.c`](42_variadic.c) | a function can take "any number" of arguments, like printf does, with stdarg.h. |
 | [`43_qsort.c`](43_qsort.c) | qsort sorts anything, if you give it a function that compares two items. |
 | [`44_scope.c`](44_scope.c) | a variable only exists inside the { } where it was created. |
+| [`45_ternary.c`](45_ternary.c) | test ? a : b is a small if/else that gives back a value. |
