@@ -66,3 +66,4 @@ The expected output is written in a comment next to each `printf`.
 | [`49_float_compare.c`](49_float_compare.c) | decimals are stored approximately, so never compare them with ==. |
 | [`50_characters.c`](50_characters.c) | a char is a small number, so you can do arithmetic on letters. |
 | [`51_caesar_cipher.c`](51_caesar_cipher.c) | shift every letter by the same amount, and use % 26 to wrap from z to a. |
+| [`52_palindrome.c`](52_palindrome.c) | walk two indexes from both ends; if they ever disagree, it is not a palindrome. |
