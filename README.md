@@ -38,7 +38,7 @@ The expected output is written in a comment next to each `printf`.
 | [`21_static.c`](21_static.c) | a static variable inside a function keeps its value between calls. |
 | [`22_macros.c`](22_macros.c) | #define replaces text BEFORE the program is compiled. |
 | [`23_bits.c`](23_bits.c) | work directly on the 0s and 1s of a number. |
-| [`24_function_pointers.c`](24_function_pointers.c) | a pointer can hold the address of a function, |
+| [`24_function_pointers.c`](24_function_pointers.c) | a pointer can hold the address of a function, so you can pass a function to another one. |
 | [`25_linked_list.c`](25_linked_list.c) | a chain of boxes, each holding a value and the address of the next box. |
 | [`26_stack.c`](26_stack.c) | a stack is "last in, first out", like a pile of plates. |
 | [`27_sorting.c`](27_sorting.c) | bubble sort swaps neighbours until nothing is out of order. |
