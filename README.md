@@ -58,3 +58,4 @@ The expected output is written in a comment next to each `printf`.
 | [`41_union.c`](41_union.c) | a union keeps ONE of several types in the same memory; a tag says which one. |
 | [`42_variadic.c`](42_variadic.c) | a function can take "any number" of arguments, like printf does, with stdarg.h. |
 | [`43_qsort.c`](43_qsort.c) | qsort sorts anything, if you give it a function that compares two items. |
+| [`44_scope.c`](44_scope.c) | a variable only exists inside the { } where it was created. |
