@@ -67,3 +67,4 @@ The expected output is written in a comment next to each `printf`.
 | [`50_characters.c`](50_characters.c) | a char is a small number, so you can do arithmetic on letters. |
 | [`51_caesar_cipher.c`](51_caesar_cipher.c) | shift every letter by the same amount, and use % 26 to wrap from z to a. |
 | [`52_palindrome.c`](52_palindrome.c) | walk two indexes from both ends; if they ever disagree, it is not a palindrome. |
+| [`53_count_words.c`](53_count_words.c) | remember if you are inside a word; a new word starts when that flips to true. |
