@@ -60,3 +60,4 @@ The expected output is written in a comment next to each `printf`.
 | [`43_qsort.c`](43_qsort.c) | qsort sorts anything, if you give it a function that compares two items. |
 | [`44_scope.c`](44_scope.c) | a variable only exists inside the { } where it was created. |
 | [`45_ternary.c`](45_ternary.c) | test ? a : b is a small if/else that gives back a value. |
+| [`46_break_continue.c`](46_break_continue.c) | break leaves the loop, continue jumps straight to the next turn. |
