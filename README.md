@@ -63,3 +63,4 @@ The expected output is written in a comment next to each `printf`.
 | [`46_break_continue.c`](46_break_continue.c) | break leaves the loop, continue jumps straight to the next turn. |
 | [`47_sizeof.c`](47_sizeof.c) | sizeof gives the size of a type or variable, in bytes. |
 | [`48_integer_limits.c`](48_integer_limits.c) | an int has a biggest value; check BEFORE you go past it. |
+| [`49_float_compare.c`](49_float_compare.c) | decimals are stored approximately, so never compare them with ==. |
