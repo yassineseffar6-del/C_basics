@@ -71,3 +71,4 @@ The expected output is written in a comment next to each `printf`.
 | [`54_selection_sort.c`](54_selection_sort.c) | find the smallest item left, put it at the front, repeat. |
 | [`55_insertion_sort.c`](55_insertion_sort.c) | take the next item and slide it left until it fits, like sorting cards in your hand. |
 | [`56_merge_sort.c`](56_merge_sort.c) | cut the array in two, sort each half, then merge the two sorted halves. |
+| [`57_sieve.c`](57_sieve.c) | to find every prime up to N, cross out the multiples of each prime. |
