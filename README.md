@@ -90,3 +90,4 @@ The expected output is written in a comment next to each `printf`.
 | [From source file to program](docs/compiling.md) | What gcc does between your `.c` file and the program you run. |
 | [Finding a bug](docs/debugging.md) | A method first, then the few gdb commands that matter. |
 | [Exercises](docs/exercises.md) | Small changes to make to the programs, from easy to hard. |
+| [Useful gcc flags](docs/gcc_flags.md) | The handful of options worth typing every time, and why. |
