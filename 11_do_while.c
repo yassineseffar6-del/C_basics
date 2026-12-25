@@ -1,5 +1,4 @@
-// Idea: do ... while runs the block FIRST and tests afterwards,
-// so the block always runs at least once.
+// Idea: do ... while runs the block FIRST and tests afterwards, so it always runs at least once.
 
 #include <stdio.h>
 
