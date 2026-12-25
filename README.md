@@ -96,3 +96,4 @@ The expected output is written in a comment next to each `printf`.
 | [Operators and their priority](docs/operators.md) | What is computed first, and the traps that come with it. |
 | [Pointers on one page](docs/pointers.md) | The symbols `&`, `*` and `->`, with one picture. |
 | [printf formats](docs/printf_formats.md) | Which `%` code goes with which type. |
+| [Stack and heap](docs/stack_and_heap.md) | Where variables live, and who is in charge of cleaning up. |
