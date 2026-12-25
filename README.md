@@ -69,3 +69,4 @@ The expected output is written in a comment next to each `printf`.
 | [`52_palindrome.c`](52_palindrome.c) | walk two indexes from both ends; if they ever disagree, it is not a palindrome. |
 | [`53_count_words.c`](53_count_words.c) | remember if you are inside a word; a new word starts when that flips to true. |
 | [`54_selection_sort.c`](54_selection_sort.c) | find the smallest item left, put it at the front, repeat. |
+| [`55_insertion_sort.c`](55_insertion_sort.c) | take the next item and slide it left until it fits, like sorting cards in your hand. |
