@@ -1,6 +1,6 @@
-#include <stdio.h>
+// Idea: n % 10 reads the last digit and n / 10 removes it, so a while loop can add them all.
 
-/* Sums the digits of a number with a while loop. */
+#include <stdio.h>
 
 int main(void) {
     int n = 4821;
@@ -11,6 +11,6 @@ int main(void) {
         n /= 10;         /* drop the last digit */
     }
 
-    printf("Digit sum: %d\n", sum);
+    printf("Digit sum: %d\n", sum);   // Digit sum: 15
     return 0;
 }

@@ -50,7 +50,7 @@ The expected output is written in a comment next to each `printf`.
 | [`33_matrix_multiply.c`](33_matrix_multiply.c) | entry (i, j) of A x B is row i of A times column j of B. |
 | [`34_pair6.c`](34_pair6.c) | a function returns only one thing, but that thing can be a struct holding a pair. |
 | [`35_loop_patterns.c`](35_loop_patterns.c) | a loop inside a loop draws grids: the outer one picks the row, the inner one fills it. |
-| [`36_while_loop.c`](36_while_loop.c) | (no summary yet) |
+| [`36_while_loop.c`](36_while_loop.c) | n % 10 reads the last digit and n / 10 removes it, so a while loop can add them all. |
 | [`37_struct_pointers.c`](37_struct_pointers.c) | with a pointer to a struct, p->x is a short way to write (*p).x. |
 | [`38_dynamic_array.c`](38_dynamic_array.c) | an array that grows: when it is full, realloc hands back a bigger block. |
 | [`39_binary_search_tree.c`](39_binary_search_tree.c) | a tree where smaller values go left and bigger go right, so search halves the work. |
