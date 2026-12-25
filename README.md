@@ -76,3 +76,4 @@ The expected output is written in a comment next to each `printf`.
 | [`59_to_binary.c`](59_to_binary.c) | the remainder of a division by 2 gives the binary digits, from last to first. |
 | [`60_sscanf.c`](60_sscanf.c) | sscanf is scanf reading from a string, handy to pull values out of a line. |
 | [`61_strtol.c`](61_strtol.c) | strtol turns text into a number AND tells you where it stopped reading. |
+| [`62_array_of_strings.c`](62_array_of_strings.c) | an array of strings is an array of pointers, each one to a first letter. |
