@@ -1,5 +1,4 @@
-// Idea: a pointer can hold the address of a function,
-// so you can pass a function to another function.
+// Idea: a pointer can hold the address of a function, so you can pass a function to another one.
 
 #include <stdio.h>
 
