@@ -87,3 +87,4 @@ The expected output is written in a comment next to each `printf`.
 |---|---|
 | [How slow is it?](docs/big_o.md) | Big O describes how the work grows when the data grows. |
 | [Error messages, translated](docs/common_errors.md) | What gcc says, and what it usually means. |
+| [From source file to program](docs/compiling.md) | What gcc does between your `.c` file and the program you run. |
