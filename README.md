@@ -80,3 +80,9 @@ The expected output is written in a comment next to each `printf`.
 | [`63_doubly_linked_list.c`](63_doubly_linked_list.c) | give each box a link to the previous one too, and you can walk both ways. |
 | [`64_dynamic_grid.c`](64_dynamic_grid.c) | a grid sized at run time can be ONE block; cell (r, c) sits at r * cols + c. |
 | [`65_assert.c`](65_assert.c) | assert stops the program at once when something you were sure of is false. |
+
+## Notes
+
+| Page | What is in it |
+|---|---|
+| [How slow is it?](docs/big_o.md) | Big O describes how the work grows when the data grows. |
