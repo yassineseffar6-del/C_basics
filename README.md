@@ -92,3 +92,4 @@ The expected output is written in a comment next to each `printf`.
 | [Exercises](docs/exercises.md) | Small changes to make to the programs, from easy to hard. |
 | [Useful gcc flags](docs/gcc_flags.md) | The handful of options worth typing every time, and why. |
 | [Glossary](docs/glossary.md) | The words used in the tutorials, one sentence each. |
+| [Splitting a program into files](docs/header_files.md) | The `.h` says what exists, the `.c` says how it works. |
