@@ -98,3 +98,4 @@ The expected output is written in a comment next to each `printf`.
 | [printf formats](docs/printf_formats.md) | Which `%` code goes with which type. |
 | [Stack and heap](docs/stack_and_heap.md) | Where variables live, and who is in charge of cleaning up. |
 | [Strings without surprises](docs/strings.md) | A C string is a row of characters that ends with `'\0'`. Everything follows from that. |
+| [Undefined behaviour](docs/undefined_behaviour.md) | Code that compiles, but for which C makes no promise at all about the result. |
